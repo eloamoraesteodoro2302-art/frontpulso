@@ -1,0 +1,176 @@
+.home-screen {
+  width: 100%;
+  color: #0F172A;
+}
+
+.home-brand-icon {
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #3B5BDB;
+}
+
+.home-brand-text {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0F172A;
+  line-height: 1;
+}
+
+.home-points-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  color: #0F172A;
+  white-space: nowrap;
+}
+
+.home-points-ring {
+  color: #2563EB;
+  font-weight: 700;
+}
+
+.home-date {
+  font-size: 0.95rem;
+  color: #64748B;
+}
+
+.home-greeting {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0F172A;
+  line-height: 1.15;
+}
+
+.home-escuta {
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.home-tag-pendente {
+  background-color: #FDE68A;
+  color: #78350F;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.home-tag-bonus {
+  background-color: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  color: #0F172A;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.home-escuta-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.25;
+}
+
+.home-escuta-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.home-responder-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0F172A;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.home-responder-link:hover {
+  background-color: #E0F2FE;
+  color: #0F172A;
+}
+
+.home-streak {
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.home-streak-icon {
+  font-size: 2.15rem;
+  line-height: 1;
+  color: #3B5BDB;
+  flex-shrink: 0;
+}
+
+.home-streak-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.home-streak-sub {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.4;
+}
+
+.home-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 12px;
+  padding: 14px 16px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.home-card:hover {
+  border-color: #94A3B8;
+  background-color: #F8FAFC;
+}
+
+.home-card-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.home-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.3;
+}
+
+.home-card-sub {
+  font-size: 0.88rem;
+  color: #64748B;
+  line-height: 1.35;
+}
+
+.home-card-arrow {
+  font-size: 1.1rem;
+  color: #64748B;
+  flex-shrink: 0;
+}
+
+@media (max-width: 575.98px) {
+  .home-greeting {
+    font-size: 1.8rem;
+  }
+
+  .home-escuta-title {
+    font-size: 1.25rem;
+  }
+}

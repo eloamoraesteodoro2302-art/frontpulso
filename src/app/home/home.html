@@ -1,0 +1,63 @@
+<div class="home-screen d-flex flex-column">
+  <!-- Topo: marca pulso e badge de pontos -->
+  <header class="d-flex justify-content-between align-items-center mb-4">
+    <div class="d-flex align-items-center gap-2">
+      <span class="home-brand-icon" aria-hidden="true">🌀</span>
+      <span class="home-brand-text">Pulso</span>
+    </div>
+
+    <a routerLink="/pontos" class="home-points-badge text-decoration-none">
+      <span class="home-points-ring" aria-hidden="true">◎</span>
+      <span><strong>68</strong> pontos</span>
+    </a>
+  </header>
+
+  <!-- Escuta do dia (sem caixa fechada, igual ao Figma) -->
+  <section class="home-escuta py-3">
+    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+      <span class="home-tag-pendente">📅 Pendente hoje</span>
+      <span class="home-tag-bonus">◎ +10 pontos</span>
+    </div>
+
+    <h2 class="home-escuta-title mb-2">Sua escuta de hoje</h2>
+    <p class="home-escuta-desc mb-3">
+      3 perguntas sobre o seu dia. Fecha as 23h59.
+    </p>
+
+    <div class="text-center pt-1">
+      <a routerLink="/escuta" class="home-responder-link text-decoration-none">
+        Responder agora <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Sequência de dias -->
+  <section class="home-streak py-3 d-flex align-items-center gap-3">
+    <span class="home-streak-icon" aria-hidden="true">🌀</span>
+    <div>
+      <div class="home-streak-title">4 dias seguidos</div>
+      <div class="home-streak-sub">Mais 3 dias e você ganha +30 pontos de bônus.</div>
+    </div>
+  </section>
+
+  <!-- Ações rápidas -->
+  <section class="d-flex flex-column gap-3 mt-2">
+    <a routerLink="/devolutivas" class="home-card text-decoration-none">
+      <span class="home-card-icon" aria-hidden="true">📄</span>
+      <div class="flex-grow-1 min-w-0">
+        <div class="home-card-title">Nova devolutiva</div>
+        <div class="home-card-sub">Manutenção · pausa extra na passagem de turno</div>
+      </div>
+      <span class="home-card-arrow" aria-hidden="true">→</span>
+    </a>
+
+    <a routerLink="/manifestacao" class="home-card text-decoration-none">
+      <span class="home-card-icon" aria-hidden="true">🎫</span>
+      <div class="flex-grow-1 min-w-0">
+        <div class="home-card-title">Acompanhar protocolo</div>
+        <div class="home-card-sub">Consulte o andamento com o seu código</div>
+      </div>
+      <span class="home-card-arrow" aria-hidden="true">→</span>
+    </a>
+  </section>
+</div>
