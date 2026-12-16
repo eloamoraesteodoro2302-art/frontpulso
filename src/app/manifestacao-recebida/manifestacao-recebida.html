@@ -1,0 +1,68 @@
+<div class="recebida-page">
+  <div class="recebida-container">
+
+    <!-- Topo: Botão Voltar -->
+    <header class="recebida-header">
+      <a routerLink="/manifestar" class="btn-voltar" aria-label="Voltar para manifestar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+    </header>
+
+    <!-- Título e Orientação -->
+    <section class="recebida-intro">
+      <h1>Manifestação recebida</h1>
+      <p>Ninguém sabe quem enviou. Para acompanhar, você precisa deste código.</p>
+    </section>
+
+    <!-- Card do Protocolo -->
+    <section class="card-protocolo">
+      <span class="protocolo-meta">Protocolo · {{ dataEnvio }}</span>
+      <strong class="protocolo-codigo">{{ protocolo }}</strong>
+
+      <button type="button" class="btn-copiar" (click)="copiarCodigo()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+        </svg>
+        <span>{{ copiado ? 'Código copiado!' : 'Copiar código' }}</span>
+      </button>
+    </section>
+
+    <p class="aviso-print">
+      Anote ou tire um print. Sem o código não é possível recuperar a manifestação.
+    </p>
+
+    <!-- Linha do Tempo de Status -->
+    <section class="timeline-status">
+      <div class="timeline-linha"></div>
+
+      <div class="status-passo ativo">
+        <span class="ponto-status">
+          <span class="ponto-interno"></span>
+        </span>
+        <span class="status-label">Recebida</span>
+      </div>
+
+      <div class="status-passo">
+        <span class="ponto-status"></span>
+        <span class="status-label">Em análise</span>
+      </div>
+
+      <div class="status-passo">
+        <span class="ponto-status"></span>
+        <span class="status-label">Encerrada</span>
+      </div>
+    </section>
+
+    <!-- Botão Principal -->
+    <footer class="recebida-footer">
+      <a routerLink="/home" class="btn-guardei">
+        Já guardei o código
+      </a>
+    </footer>
+
+  </div>
+</div>

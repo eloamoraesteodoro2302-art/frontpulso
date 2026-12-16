@@ -1,0 +1,203 @@
+.manifestar-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 20px 96px;
+  color: #111521;
+}
+
+.manifestar-container {
+  width: 100%;
+  max-width: 540px;
+}
+
+.manifestar-header {
+  margin-bottom: 24px;
+}
+
+.manifestar-header h1 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.manifestar-header p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: #475569;
+  margin: 0;
+}
+
+.bloco-campo {
+  margin-bottom: 22px;
+}
+
+.campo-label {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111521;
+}
+
+.opcoes-tipo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tipo-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 16px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #111521;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.tipo-card.selecionado {
+  background-color: #E8EEF6;
+  border-color: #111521;
+}
+
+.radio-circulo {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1.5px solid #64748B;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tipo-card.selecionado .radio-circulo {
+  border-color: #111521;
+  background-color: #111521;
+}
+
+.radio-ponto {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+}
+
+/* Textarea */
+.textarea-wrapper {
+  position: relative;
+  background-color: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+  padding: 14px 14px 32px;
+}
+
+.textarea-wrapper:focus-within {
+  border-color: #111521;
+}
+
+.textarea-wrapper textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: #111521;
+  background: transparent;
+}
+
+.textarea-wrapper textarea::placeholder {
+  color: #64748B;
+}
+
+.contador {
+  position: absolute;
+  bottom: 10px;
+  right: 14px;
+  font-size: 0.78rem;
+  color: #64748B;
+}
+
+/* Botão Enviar */
+.btn-enviar {
+  width: 100%;
+  padding: 15px;
+  background-color: #111521;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-enviar:disabled {
+  background-color: #93D5EE;
+  color: #111521;
+  cursor: not-allowed;
+}
+
+/* Menu Inferior Flutuante (Pílula) */
+.bottom-nav {
+  position: fixed;
+  bottom: 24px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.bottom-nav-pill {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 14px;
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border: 1px solid #CBD5E1;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(17, 21, 33, 0.08);
+}
+
+.nav-item {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #111521;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #E2E8F0;
+}
+
+.nav-item.ativo {
+  background-color: #BAE6FD;
+  color: #0F172A;
+}
+

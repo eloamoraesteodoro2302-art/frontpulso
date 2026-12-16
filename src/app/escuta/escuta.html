@@ -1,0 +1,68 @@
+<div class="escuta-page">
+  <div class="escuta-container">
+    
+    <!-- Topo: Botão Voltar -->
+    <header class="escuta-header">
+      <a routerLink="/home" class="btn-voltar" aria-label="Voltar para início">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </a>
+    </header>
+
+    <!-- Pergunta 1 -->
+    <section class="pergunta-bloco">
+      <h1 class="pergunta-titulo">Ontem, você conseguiu fazer uma pausa de verdade?</h1>
+
+      <div class="opcoes-lista">
+        @for (opcao of opcoesPausa; track opcao) {
+          <button 
+            type="button" 
+            class="opcao-card" 
+            [class.selecionado]="pausaSelecionada === opcao"
+            (click)="selecionarPausa(opcao)">
+            <span class="radio-circulo">
+              @if (pausaSelecionada === opcao) {
+                <span class="radio-ponto"></span>
+              }
+            </span>
+            <span class="opcao-texto">{{ opcao }}</span>
+          </button>
+        }
+      </div>
+
+      <p class="pergunta-nota">Não existe resposta certa. Conta como foi.</p>
+    </section>
+
+    <!-- Pergunta 2 -->
+    <section class="pergunta-bloco">
+      <h2 class="pergunta-titulo">Quando você chegou em casa ontem, como estava sua energia?</h2>
+
+      <div class="escala-grid">
+        @for (nivel of niveisEnergia; track nivel) {
+          <button 
+            type="button" 
+            class="escala-box" 
+            [class.selecionado]="energiaSelecionada === nivel"
+            (click)="selecionarEnergia(nivel)">
+            {{ nivel }}
+          </button>
+        }
+      </div>
+
+      <div class="escala-legendas">
+        <span>No zero</span>
+        <span>Sobrando</span>
+      </div>
+    </section>
+
+    <!-- Botão Seguir (seguindo o padrão escuro da tela de Login) -->
+    <footer class="escuta-footer">
+      <a routerLink="/escuta-enviada" class="btn-seguir">
+        Seguir <span>&rarr;</span>
+      </a>
+    </footer>
+
+  </div>
+</div>

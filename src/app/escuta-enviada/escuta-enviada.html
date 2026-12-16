@@ -1,0 +1,75 @@
+<div class="enviada-page">
+  <div class="enviada-container">
+
+    <!-- Topo: Pílula de Pontos à direita -->
+    <header class="enviada-header">
+      <div class="pontos-badge">
+        <span class="ponto-icone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
+          </svg>
+        </span>
+        <strong>{{ pontosTotais }}</strong> <span>pontos</span>
+      </div>
+    </header>
+
+    <!-- Cabeçalho de Sucesso -->
+    <section class="sucesso-bloco">
+      <div class="check-circulo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+
+      <h1 class="sucesso-titulo">Escuta de hoje enviada</h1>
+
+      <div class="ganho-pontos">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
+        </svg>
+        <span>+{{ pontosGanhos }} pontos</span>
+      </div>
+    </section>
+
+    <!-- Card 1: Sequência de Dias -->
+    <section class="card-sequencia">
+      <div class="espiral-wrapper">
+        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+          <!-- Arco de progresso externo -->
+          <circle cx="32" cy="32" r="27" stroke="#CBD5E1" stroke-width="3.5" />
+          <path d="M 32 5 A 27 27 0 1 1 8 44" stroke="#4353FF" stroke-width="3.5" stroke-linecap="round" />
+          <!-- Espiral interna Pulso -->
+          <path d="M32 32c0-1.5 1.2-2.7 2.7-2.7 2.5 0 4.5 2 4.5 4.5 0 3.7-3 6.7-6.7 6.7-5 0-9-4-9-9 0-6.2 5-11.2 11.2-11.2 7.5 0 13.5 6 13.5 13.5" stroke="#111521" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="sequencia-info">
+        <h2>{{ diasSeguidos }} dias seguidos</h2>
+        <p>Faltam {{ diasFaltantes }} para o bônus de +30. Amanhã a escuta abre às 6h.</p>
+      </div>
+    </section>
+
+    <!-- Card 2: Privacidade e Transparência -->
+    <section class="card-privacidade">
+      <div class="privacidade-item topo">
+        <h3>Com o seu nome</h3>
+        <p>Que você respondeu hoje (para os pontos).</p>
+      </div>
+
+      <div class="privacidade-item base">
+        <h3>Sem o seu nome</h3>
+        <p>As suas respostas. Vão para o painel somadas às do setor.</p>
+      </div>
+    </section>
+
+    <!-- Rodapé: Botão Voltar ao início -->
+    <footer class="enviada-footer">
+      <a routerLink="/home" class="btn-voltar-inicio">
+        Voltar ao início
+      </a>
+    </footer>
+
+  </div>
+</div>

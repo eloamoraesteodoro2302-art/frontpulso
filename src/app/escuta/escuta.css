@@ -1,0 +1,176 @@
+.escuta-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  justify-content: center;
+  padding: 24px 20px 32px;
+  font-family: inherit;
+  color: #111521;
+}
+
+.escuta-container {
+  width: 100%;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+}
+
+.escuta-header {
+  margin-bottom: 24px;
+}
+
+.btn-voltar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #111521;
+  text-decoration: none;
+  padding: 4px;
+  border-radius: 8px;
+  transition: opacity 0.2s;
+}
+
+.btn-voltar:hover {
+  opacity: 0.7;
+}
+
+.pergunta-bloco {
+  margin-bottom: 32px;
+}
+
+.pergunta-titulo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #111521;
+  margin-bottom: 20px;
+}
+
+/* Lista de opções de rádio */
+.opcoes-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.opcao-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.opcao-card:hover {
+  border-color: #64748B;
+}
+
+.opcao-card.selecionado {
+  background-color: #E2E8F0;
+  border-color: #111521;
+}
+
+.radio-circulo {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #64748B;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.opcao-card.selecionado .radio-circulo {
+  border-color: #111521;
+  background-color: #111521;
+}
+
+.radio-ponto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+}
+
+.opcao-texto {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1E293B;
+}
+
+.pergunta-nota {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #64748B;
+}
+
+/* Escala de Energia (1 a 5) */
+.escala-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.escala-box {
+  height: 54px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111521;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.escala-box:hover {
+  border-color: #64748B;
+}
+
+.escala-box.selecionado {
+  background-color: #111521;
+  border-color: #111521;
+  color: #FFFFFF;
+}
+
+.escala-legendas {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: #64748B;
+}
+
+/* Botão Seguir */
+.escuta-footer {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.btn-seguir {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 15px;
+  background-color: #111521;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+}
+
+.btn-seguir:hover {
+  background-color: #1E293B;
+}

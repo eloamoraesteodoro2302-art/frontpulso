@@ -1,0 +1,104 @@
+<div class="pontos-page">
+  <div class="pontos-container">
+    
+    <!-- Cabeçalho -->
+    <header class="pontos-header">
+      <h1>Pontos</h1>
+      <div class="saldo-destaque">
+        <strong>{{ pontosDisponiveis }}</strong>
+        <span>pontos disponíveis</span>
+      </div>
+    </header>
+
+    <!-- Card Sequência -->
+    <section class="card-sequencia">
+      <div class="espiral-wrapper">
+        <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="27" stroke="#CBD5E1" stroke-width="3.5" />
+          <path d="M 32 5 A 27 27 0 1 1 8 44" stroke="#4353FF" stroke-width="3.5" stroke-linecap="round" />
+          <path d="M32 32c0-1.5 1.2-2.7 2.7-2.7 2.5 0 4.5 2 4.5 4.5 0 3.7-3 6.7-6.7 6.7-5 0-9-4-9-9 0-6.2 5-11.2 11.2-11.2 7.5 0 13.5 6 13.5 13.5" stroke="#111521" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="sequencia-texto">
+        <h2>{{ diasSequencia }} de 7 dias</h2>
+        <p>A sequência zera se um dia ficar sem resposta.</p>
+      </div>
+    </section>
+
+    <!-- Como ganhar -->
+    <section class="secao-lista">
+      <h3 class="secao-titulo">Como ganhar</h3>
+      <div class="lista-linhas">
+        @for (item of regrasGanho; track item.titulo) {
+          <div class="linha-ganho">
+            <span>{{ item.titulo }}</span>
+            <strong>{{ item.pontos }}</strong>
+          </div>
+        }
+      </div>
+    </section>
+
+    <!-- Trocar -->
+    <section class="secao-lista">
+      <h3 class="secao-titulo">Trocar (exemplos definidos pela empresa)</h3>
+      <div class="lista-trocas">
+        @for (rec of recompensas; track rec.titulo) {
+          <div class="linha-troca">
+            <div class="troca-esq">
+              <span class="icone-alvo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
+                </svg>
+              </span>
+              <div>
+                <h4>{{ rec.titulo }}</h4>
+                <p>{{ rec.detalhe }}</p>
+              </div>
+            </div>
+            <span class="seta">&rarr;</span>
+          </div>
+        }
+      </div>
+    </section>
+
+    <p class="nota-rodape">
+      Os pontos contam presença. Não dependem do que você responde e ninguém vê o saldo de outra pessoa.
+    </p>
+
+  </div>
+
+  <!-- Barra de Navegação Inferior Flutuante -->
+<nav class="bottom-nav">
+  <div class="bottom-nav-pill">
+    <a routerLink="/home" class="nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+    </a>
+
+    <a routerLink="/manifestar" class="nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+    </a>
+
+    <!-- Deixe 'ativo' na rota correspondente à tela atual -->
+    <a routerLink="/devolutivas" class="nav-item ativo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line>
+      </svg>
+    </a>
+
+    <a routerLink="/pontos" class="nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"></circle>
+        <circle cx="12" cy="12" r="2.5" fill="currentColor"></circle>
+      </svg>
+    </a>
+  </div>
+</nav>
+</div>

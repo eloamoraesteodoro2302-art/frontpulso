@@ -1,0 +1,179 @@
+.recebida-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  justify-content: center;
+  padding: 24px 20px 32px;
+  color: #111521;
+}
+
+.recebida-container {
+  width: 100%;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+}
+
+.recebida-header {
+  margin-bottom: 24px;
+}
+
+.btn-voltar {
+  display: inline-flex;
+  color: #111521;
+  text-decoration: none;
+  padding: 4px;
+}
+
+.recebida-intro {
+  margin-bottom: 24px;
+}
+
+.recebida-intro h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.recebida-intro p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: #475569;
+  margin: 0;
+}
+
+/* Card Protocolo */
+.card-protocolo {
+  background-color: #FFFFFF;
+  border: 1.5px solid #94A3B8;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.protocolo-meta {
+  font-size: 0.8rem;
+  color: #64748B;
+  margin-bottom: 6px;
+}
+
+.protocolo-codigo {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #111521;
+  margin-bottom: 14px;
+}
+
+.btn-copiar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111521;
+  cursor: pointer;
+}
+
+.btn-copiar:hover {
+  opacity: 0.75;
+}
+
+.aviso-print {
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: #475569;
+  margin: 0 0 28px 0;
+}
+
+/* Linha do tempo */
+.timeline-status {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.timeline-linha {
+  position: absolute;
+  top: 7px;
+  left: 8px;
+  right: 24px;
+  height: 1.5px;
+  background-color: #CBD5E1;
+  z-index: 1;
+}
+
+.status-passo {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.ponto-status {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  border: 1.5px solid #94A3B8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-passo.ativo .ponto-status {
+  background-color: #111521;
+  border-color: #111521;
+}
+
+.ponto-interno {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+}
+
+.status-label {
+  font-size: 0.82rem;
+  color: #64748B;
+}
+
+.status-passo.ativo .status-label {
+  color: #111521;
+  font-weight: 700;
+}
+
+/* Botão Final */
+.recebida-footer {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.btn-guardei {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 15px;
+  background-color: #111521;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+}
+
+.btn-guardei:hover {
+  background-color: #1E293B;
+}
